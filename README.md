@@ -1,56 +1,90 @@
-# THE LAST TRANSMISSION — Expanded Game Update
+# THE LAST TRANSMISSION
 
-A mobile-first space mystery and mini-game collection built with Node.js, Socket.IO and a lightweight browser frontend.
+**Trust your crew. Question everything. Save the galaxy.**
 
-## Run locally
+A multiplayer space-themed mystery game where players solve quizzes, investigate clues, uncover the hidden saboteur, and save their crew.
 
-Requirements: Node.js 18+ and npm.
+**Live Demo:** https://the-last-transmission-k1vw.onrender.com/
 
-```bash
-npm install
-npm start
-```
+## About
 
-Open http://localhost:3000.
+THE LAST TRANSMISSION combines social deduction, investigation, general knowledge, and daily puzzles into an interactive space-themed gaming experience.
 
-## What's included
+Players investigate suspicious activities, analyse evidence, complete knowledge challenges, and identify the saboteur before the mission is lost.
 
-- Solo mystery and 2–5 player multiplayer mystery.
-- Quiz Arcade and Daily Transmission with 112 questions across 28 categories.
-- Wrong answers show the correct answer plus a short explanation. Incorrect quiz answers deduct 25 points; correct answers earn difficulty-based points.
-- Space Wordle with 300 rotating daily answer words, six attempts, a final-attempt hint, duplicate-letter-aware color feedback, streaks and XP.
-- A broad accepted-guess dictionary containing 14,593 five-letter English entries, so ordinary valid words are not restricted to the small answer list.
-- Daily cute space buddy character and rotating encouragement message, plus celebratory completion pop-ups.
-- Redesigned home banner using the supplied space GIF, with the updated tagline “Trust your crew. Question everything.”
-- Voting now uses an explicit select-then-confirm flow with a visible selected state and a Clear button.
-- Results knowledge-score breakdown is collapsible.
-- Quit game control during active solo/quiz/Wordle/multiplayer rounds.
-- Local progress tracking for XP, quiz accuracy, topic performance, Wordle streaks and history.
+## Features
 
-## Daily content behaviour
+- Mystery Mode – Investigate crew members and uncover the saboteur.
+- Multiplayer – Play with 2–5 players.
+- Investigation – Examine clues, compare alibis, and analyse mission logs.
+- Quiz Arena – Test your knowledge across multiple categories.
+- Space Wordle – Solve five-letter word puzzles.
+- Daily Challenges – Play rotating quizzes and word puzzles.
+- Progress Tracking – Track XP, scores, accuracy, and streaks.
+- Achievements – Celebrate completed challenges and milestones.
 
-Daily Wordle answer, daily quiz selection and the cute buddy rotate based on the device date. This means the app has a fresh daily challenge without requiring a content server. The question bank and word list are bundled locally, however: new questions are not downloaded from the internet automatically. To publish genuinely new content each day across all users, connect a maintained content API or update the server's content files.
+## Tech Stack
 
-## Multiplayer
+- HTML5
+- CSS3
+- JavaScript
+- Node.js
+- Socket.IO
 
-1. Choose Multiplayer.
-2. Enter your own name. Blank names are rejected; no random player names are assigned.
-3. Create a room and share its six-character code, or enter a code to join.
-4. Rooms support 2–5 players. The host launches when at least two players are present and all non-host players are ready.
-5. One saboteur is assigned server-side.
+## Project Structure
 
-## Data and limitations
+    the-last-transmission/
+    ├── public/
+    │   ├── index.html
+    │   ├── questions.json
+    │   └── bg.gif
+    ├── server.js
+    ├── package.json
+    ├── README.md
+    └── smoke-test.js
 
-- XP, Wordle state, quiz history and best scores are stored in local browser storage. Wordle streak dates use the device local calendar (rather than UTC), and the displayed streak expires after a missed day. There is no account system or global leaderboard.
-- Multiplayer room state is held in server memory and is lost if the server restarts.
-- Solo questions are sent to the browser; solo answer data is not cheat-proof.
-- The banner slot remains a placeholder pending the original banner artwork. The supplied animated space GIF is used as the background.
-- Browser-based visual QA and live multiplayer testing should be completed before public deployment.
+## Installation and Setup
 
-## Test
+### Prerequisites
 
-```bash
-npm test
-```
+- Node.js 18 or later
+- npm
+- Git
 
-Install dependencies first. Automated tests do not replace testing the UI in a browser.
+### 1. Clone the Repository
+
+    git clone https://github.com/mouryasree14/the-last-transmission.git
+
+### 2. Navigate to the Project Directory
+
+    cd the-last-transmission
+
+### 3. Install Dependencies
+
+    npm install
+
+### 4. Start the Server
+
+    npm start
+
+### 5. Open in Browser
+
+    http://localhost:3000
+
+## Deployment
+
+The application is deployed using Render.
+
+**Live URL:** https://the-last-transmission-k1vw.onrender.com/
+
+## Objective
+
+Investigate carefully, think strategically, and trust wisely.
+
+Can you identify the saboteur before the final transmission?
+
+---
+
+**THE LAST TRANSMISSION**
+
+*One crew. One mission. One hidden saboteur.*
