@@ -1,0 +1,1682 @@
+[
+  {
+    "id": "q001",
+    "category": "Geography",
+    "difficulty": "medium",
+    "text": "Which is the largest ocean on Earth?",
+    "options": [
+      "Atlantic Ocean",
+      "Indian Ocean",
+      "Pacific Ocean",
+      "Arctic Ocean"
+    ],
+    "answer": 2,
+    "explanation": "The Pacific covers about a third of Earth's surface.",
+    "time": 15
+  },
+  {
+    "id": "q002",
+    "category": "Space",
+    "difficulty": "easy",
+    "text": "Which planet is known as the Red Planet?",
+    "options": [
+      "Venus",
+      "Mars",
+      "Jupiter",
+      "Mercury"
+    ],
+    "answer": 1,
+    "explanation": "Iron oxide on its surface gives Mars its red color.",
+    "time": 15
+  },
+  {
+    "id": "q003",
+    "category": "Geography",
+    "difficulty": "medium",
+    "text": "What is the capital of Australia?",
+    "options": [
+      "Sydney",
+      "Melbourne",
+      "Perth",
+      "Canberra"
+    ],
+    "answer": 3,
+    "explanation": "Canberra was purpose-built as the capital in the early 1900s.",
+    "time": 15
+  },
+  {
+    "id": "q004",
+    "category": "Science",
+    "difficulty": "easy",
+    "text": "Which element has atomic number 1?",
+    "options": [
+      "Hydrogen",
+      "Helium",
+      "Lithium",
+      "Carbon"
+    ],
+    "answer": 0,
+    "explanation": "Hydrogen has one proton.",
+    "time": 15
+  },
+  {
+    "id": "q005",
+    "category": "Geography",
+    "difficulty": "hard",
+    "text": "Which is the longest river in Europe?",
+    "options": [
+      "Danube",
+      "Rhine",
+      "Volga",
+      "Dnieper"
+    ],
+    "answer": 2,
+    "explanation": "The Volga runs about 3,500 km.",
+    "time": 15
+  },
+  {
+    "id": "q006",
+    "category": "History",
+    "difficulty": "easy",
+    "text": "Who was the first person to walk on the Moon?",
+    "options": [
+      "Buzz Aldrin",
+      "Neil Armstrong",
+      "Yuri Gagarin",
+      "Alan Shepard"
+    ],
+    "answer": 1,
+    "explanation": "Neil Armstrong stepped onto the Moon in 1969.",
+    "time": 15
+  },
+  {
+    "id": "q007",
+    "category": "Technology",
+    "difficulty": "easy",
+    "text": "What does CPU stand for?",
+    "options": [
+      "Central Processing Unit",
+      "Computer Power Unit",
+      "Core Program Utility",
+      "Central Program Update"
+    ],
+    "answer": 0,
+    "explanation": "The CPU is the main processor of a computer.",
+    "time": 15
+  },
+  {
+    "id": "q008",
+    "category": "Mathematics",
+    "difficulty": "medium",
+    "text": "What is 15% of 200?",
+    "options": [
+      "20",
+      "25",
+      "30",
+      "35"
+    ],
+    "answer": 2,
+    "explanation": "0.15 × 200 = 30.",
+    "time": 15
+  },
+  {
+    "id": "q009",
+    "category": "Science",
+    "difficulty": "medium",
+    "text": "What is the chemical symbol for gold?",
+    "options": [
+      "Ag",
+      "Au",
+      "Gd",
+      "Go"
+    ],
+    "answer": 1,
+    "explanation": "Au comes from the Latin word aurum.",
+    "time": 15
+  },
+  {
+    "id": "q010",
+    "category": "India",
+    "difficulty": "easy",
+    "text": "Which river is considered the holiest in India?",
+    "options": [
+      "Yamuna",
+      "Godavari",
+      "Narmada",
+      "Ganga"
+    ],
+    "answer": 3,
+    "explanation": "The Ganga holds deep religious significance in Hinduism.",
+    "time": 15
+  },
+  {
+    "id": "q011",
+    "category": "Sports",
+    "difficulty": "medium",
+    "text": "How many players of one team are on the field in cricket?",
+    "options": [
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "answer": 2,
+    "explanation": "Each side fields eleven players.",
+    "time": 15
+  },
+  {
+    "id": "q012",
+    "category": "Technology",
+    "difficulty": "medium",
+    "text": "What does HTTP stand for?",
+    "options": [
+      "HyperText Transfer Protocol",
+      "High Transfer Text Process",
+      "HyperText Transmission Path",
+      "Host Transfer Protocol"
+    ],
+    "answer": 0,
+    "explanation": "HTTP is the protocol used to load web pages.",
+    "time": 15
+  },
+  {
+    "id": "q013",
+    "category": "Logic",
+    "difficulty": "medium",
+    "text": "What comes next: 2, 6, 12, 20, ?",
+    "options": [
+      "28",
+      "30",
+      "32",
+      "36"
+    ],
+    "answer": 1,
+    "explanation": "The gaps grow by 2: 4, 6, 8, 10.",
+    "time": 15
+  },
+  {
+    "id": "q014",
+    "category": "Science",
+    "difficulty": "hard",
+    "text": "Who proposed the three laws of planetary motion?",
+    "options": [
+      "Newton",
+      "Galileo",
+      "Kepler",
+      "Copernicus"
+    ],
+    "answer": 2,
+    "explanation": "Johannes Kepler published them in the early 1600s.",
+    "time": 15
+  },
+  {
+    "id": "q015",
+    "category": "History",
+    "difficulty": "hard",
+    "text": "In which year did the French Revolution begin?",
+    "options": [
+      "1776",
+      "1789",
+      "1799",
+      "1815"
+    ],
+    "answer": 1,
+    "explanation": "It began in 1789 with the storming of the Bastille.",
+    "time": 15
+  },
+  {
+    "id": "q016",
+    "category": "Economics",
+    "difficulty": "medium",
+    "text": "What does GDP stand for?",
+    "options": [
+      "Gross Domestic Product",
+      "General Debt Percentage",
+      "Global Digital Price",
+      "Gross Dollar Profit"
+    ],
+    "answer": 0,
+    "explanation": "GDP measures the value of goods and services produced.",
+    "time": 15
+  },
+  {
+    "id": "q017",
+    "category": "Environment",
+    "difficulty": "medium",
+    "text": "Which gas is most abundant in Earth's atmosphere?",
+    "options": [
+      "Oxygen",
+      "Carbon dioxide",
+      "Nitrogen",
+      "Argon"
+    ],
+    "answer": 2,
+    "explanation": "Nitrogen makes up about 78% of the air.",
+    "time": 15
+  },
+  {
+    "id": "q018",
+    "category": "Logic",
+    "difficulty": "hard",
+    "text": "A farmer has 17 sheep. All but 9 run away. How many are left?",
+    "options": [
+      "8",
+      "9",
+      "17",
+      "0"
+    ],
+    "answer": 1,
+    "explanation": "“All but 9” means 9 stay.",
+    "time": 15
+  },
+  {
+    "id": "q019",
+    "category": "Civics",
+    "difficulty": "medium",
+    "text": "Who is known as the Father of the Indian Constitution?",
+    "options": [
+      "B. R. Ambedkar",
+      "Mahatma Gandhi",
+      "Jawaharlal Nehru",
+      "Sardar Patel"
+    ],
+    "answer": 0,
+    "explanation": "Dr. B. R. Ambedkar chaired the drafting committee.",
+    "time": 15
+  },
+  {
+    "id": "q020",
+    "category": "Art",
+    "difficulty": "easy",
+    "text": "Who painted the Mona Lisa?",
+    "options": [
+      "Michelangelo",
+      "Raphael",
+      "Vincent van Gogh",
+      "Leonardo da Vinci"
+    ],
+    "answer": 3,
+    "explanation": "Leonardo da Vinci painted it in the early 1500s.",
+    "time": 15
+  },
+  {
+    "id": "q021",
+    "category": "Geography",
+    "difficulty": "easy",
+    "text": "Which country is home to the city of Kyoto?",
+    "options": [
+      "China",
+      "Japan",
+      "South Korea",
+      "Thailand"
+    ],
+    "answer": 1,
+    "explanation": "Kyoto was Japan’s imperial capital for more than a thousand years.",
+    "time": 15
+  },
+  {
+    "id": "q022",
+    "category": "Geography",
+    "difficulty": "medium",
+    "text": "Which strait separates India and Sri Lanka?",
+    "options": [
+      "Palk Strait",
+      "Bering Strait",
+      "Malacca Strait",
+      "Hormuz Strait"
+    ],
+    "answer": 0,
+    "explanation": "The Palk Strait lies between Tamil Nadu and northern Sri Lanka.",
+    "time": 15
+  },
+  {
+    "id": "q023",
+    "category": "Geography",
+    "difficulty": "easy",
+    "text": "What is the smallest continent by land area?",
+    "options": [
+      "Europe",
+      "Antarctica",
+      "Australia",
+      "South America"
+    ],
+    "answer": 2,
+    "explanation": "Australia is the smallest continent by land area.",
+    "time": 15
+  },
+  {
+    "id": "q024",
+    "category": "Geography",
+    "difficulty": "medium",
+    "text": "Which mountain range traditionally marks part of the boundary between Europe and Asia?",
+    "options": [
+      "Alps",
+      "Andes",
+      "Ural Mountains",
+      "Rockies"
+    ],
+    "answer": 2,
+    "explanation": "The Ural Mountains are a conventional Europe–Asia boundary.",
+    "time": 15
+  },
+  {
+    "id": "q025",
+    "category": "Geography",
+    "difficulty": "hard",
+    "text": "Which African lake is the largest by surface area?",
+    "options": [
+      "Lake Tanganyika",
+      "Lake Victoria",
+      "Lake Malawi",
+      "Lake Chad"
+    ],
+    "answer": 1,
+    "explanation": "Lake Victoria is Africa’s largest lake by surface area.",
+    "time": 15
+  },
+  {
+    "id": "q026",
+    "category": "History",
+    "difficulty": "easy",
+    "text": "The ancient city of Pompeii was buried after the eruption of which volcano?",
+    "options": [
+      "Etna",
+      "Vesuvius",
+      "Stromboli",
+      "Krakatoa"
+    ],
+    "answer": 1,
+    "explanation": "Mount Vesuvius erupted in AD 79.",
+    "time": 15
+  },
+  {
+    "id": "q027",
+    "category": "History",
+    "difficulty": "medium",
+    "text": "The Magna Carta was sealed in which year?",
+    "options": [
+      "1066",
+      "1215",
+      "1492",
+      "1588"
+    ],
+    "answer": 1,
+    "explanation": "King John sealed the Magna Carta in 1215.",
+    "time": 15
+  },
+  {
+    "id": "q028",
+    "category": "History",
+    "difficulty": "easy",
+    "text": "Which civilization built Machu Picchu?",
+    "options": [
+      "Maya",
+      "Aztec",
+      "Inca",
+      "Olmec"
+    ],
+    "answer": 2,
+    "explanation": "Machu Picchu was built by the Inca in the Andes.",
+    "time": 15
+  },
+  {
+    "id": "q029",
+    "category": "History",
+    "difficulty": "hard",
+    "text": "Who was the first emperor of a unified China?",
+    "options": [
+      "Liu Bang",
+      "Qin Shi Huang",
+      "Kublai Khan",
+      "Sun Yat-sen"
+    ],
+    "answer": 1,
+    "explanation": "Qin Shi Huang unified China in 221 BCE.",
+    "time": 15
+  },
+  {
+    "id": "q030",
+    "category": "History",
+    "difficulty": "medium",
+    "text": "The Renaissance began in which present-day country?",
+    "options": [
+      "France",
+      "Italy",
+      "Germany",
+      "Spain"
+    ],
+    "answer": 1,
+    "explanation": "The Renaissance emerged in Italian city-states.",
+    "time": 15
+  },
+  {
+    "id": "q031",
+    "category": "Science",
+    "difficulty": "easy",
+    "text": "What is the chemical formula for water?",
+    "options": [
+      "CO2",
+      "H2O",
+      "O2",
+      "NaCl"
+    ],
+    "answer": 1,
+    "explanation": "A water molecule contains two hydrogen atoms and one oxygen atom.",
+    "time": 15
+  },
+  {
+    "id": "q032",
+    "category": "Science",
+    "difficulty": "medium",
+    "text": "Which part of a cell contains most of its genetic material?",
+    "options": [
+      "Ribosome",
+      "Nucleus",
+      "Cell membrane",
+      "Golgi apparatus"
+    ],
+    "answer": 1,
+    "explanation": "In eukaryotic cells, most DNA is housed in the nucleus.",
+    "time": 15
+  },
+  {
+    "id": "q033",
+    "category": "Science",
+    "difficulty": "easy",
+    "text": "Which vitamin can the human body produce in skin exposed to sunlight?",
+    "options": [
+      "Vitamin A",
+      "Vitamin C",
+      "Vitamin D",
+      "Vitamin K"
+    ],
+    "answer": 2,
+    "explanation": "UVB light helps the skin synthesize vitamin D.",
+    "time": 15
+  },
+  {
+    "id": "q034",
+    "category": "Science",
+    "difficulty": "medium",
+    "text": "What is the approximate speed of light in a vacuum?",
+    "options": [
+      "300,000 km/s",
+      "30,000 km/s",
+      "3,000 km/s",
+      "3 million km/s"
+    ],
+    "answer": 0,
+    "explanation": "Light travels at about 299,792 kilometres per second.",
+    "time": 15
+  },
+  {
+    "id": "q035",
+    "category": "Science",
+    "difficulty": "hard",
+    "text": "Which blood type is often called the universal red-cell donor?",
+    "options": [
+      "AB positive",
+      "O negative",
+      "A positive",
+      "B negative"
+    ],
+    "answer": 1,
+    "explanation": "O-negative red cells lack A, B and Rh(D) antigens.",
+    "time": 15
+  },
+  {
+    "id": "q036",
+    "category": "Technology",
+    "difficulty": "easy",
+    "text": "What does URL stand for?",
+    "options": [
+      "Universal Resource Link",
+      "Uniform Resource Locator",
+      "Unified Routing Language",
+      "User Reference Location"
+    ],
+    "answer": 1,
+    "explanation": "A URL identifies the location of a resource on the web.",
+    "time": 15
+  },
+  {
+    "id": "q037",
+    "category": "Technology",
+    "difficulty": "medium",
+    "text": "Which data structure follows Last In, First Out?",
+    "options": [
+      "Queue",
+      "Stack",
+      "Tree",
+      "Graph"
+    ],
+    "answer": 1,
+    "explanation": "A stack removes the most recently added item first.",
+    "time": 15
+  },
+  {
+    "id": "q038",
+    "category": "Technology",
+    "difficulty": "medium",
+    "text": "Which language is primarily used to style web pages?",
+    "options": [
+      "HTML",
+      "SQL",
+      "CSS",
+      "Python"
+    ],
+    "answer": 2,
+    "explanation": "CSS controls the presentation and layout of web documents.",
+    "time": 15
+  },
+  {
+    "id": "q039",
+    "category": "Technology",
+    "difficulty": "hard",
+    "text": "What does ACID describe in database systems?",
+    "options": [
+      "Network security rules",
+      "Transaction properties",
+      "Compression formats",
+      "CPU scheduling"
+    ],
+    "answer": 1,
+    "explanation": "ACID stands for atomicity, consistency, isolation and durability.",
+    "time": 15
+  },
+  {
+    "id": "q040",
+    "category": "Technology",
+    "difficulty": "easy",
+    "text": "What does RAM stand for?",
+    "options": [
+      "Read Access Memory",
+      "Random Access Memory",
+      "Rapid Action Module",
+      "Remote Allocation Memory"
+    ],
+    "answer": 1,
+    "explanation": "RAM is volatile working memory used by a computer.",
+    "time": 15
+  },
+  {
+    "id": "q041",
+    "category": "Mathematics",
+    "difficulty": "easy",
+    "text": "What is the square root of 144?",
+    "options": [
+      "10",
+      "11",
+      "12",
+      "14"
+    ],
+    "answer": 2,
+    "explanation": "12 × 12 = 144.",
+    "time": 15
+  },
+  {
+    "id": "q042",
+    "category": "Mathematics",
+    "difficulty": "medium",
+    "text": "A fair six-sided die is rolled. What is the probability of rolling an even number?",
+    "options": [
+      "1/6",
+      "1/3",
+      "1/2",
+      "2/3"
+    ],
+    "answer": 2,
+    "explanation": "Three of the six faces are even.",
+    "time": 15
+  },
+  {
+    "id": "q043",
+    "category": "Mathematics",
+    "difficulty": "medium",
+    "text": "What is the median of 3, 9, 2, 7, 5?",
+    "options": [
+      "3",
+      "5",
+      "7",
+      "9"
+    ],
+    "answer": 1,
+    "explanation": "Sorted values are 2, 3, 5, 7, 9; the middle value is 5.",
+    "time": 15
+  },
+  {
+    "id": "q044",
+    "category": "Mathematics",
+    "difficulty": "hard",
+    "text": "If a triangle has angles 35° and 65°, what is the third angle?",
+    "options": [
+      "70°",
+      "80°",
+      "90°",
+      "100°"
+    ],
+    "answer": 1,
+    "explanation": "Triangle angles sum to 180°.",
+    "time": 15
+  },
+  {
+    "id": "q045",
+    "category": "Logic",
+    "difficulty": "easy",
+    "text": "Which word does not belong: apple, banana, carrot, mango?",
+    "options": [
+      "Apple",
+      "Banana",
+      "Carrot",
+      "Mango"
+    ],
+    "answer": 2,
+    "explanation": "Carrot is a vegetable; the others are fruits.",
+    "time": 15
+  },
+  {
+    "id": "q046",
+    "category": "Logic",
+    "difficulty": "medium",
+    "text": "What comes next: 1, 1, 2, 3, 5, 8, ?",
+    "options": [
+      "11",
+      "12",
+      "13",
+      "15"
+    ],
+    "answer": 2,
+    "explanation": "This is the Fibonacci sequence; 5 + 8 = 13.",
+    "time": 15
+  },
+  {
+    "id": "q047",
+    "category": "Logic",
+    "difficulty": "hard",
+    "text": "A clock shows 3:15. What is the smaller angle between its hands?",
+    "options": [
+      "0°",
+      "7.5°",
+      "15°",
+      "30°"
+    ],
+    "answer": 1,
+    "explanation": "The minute hand is at 90° and the hour hand at 97.5°.",
+    "time": 15
+  },
+  {
+    "id": "q048",
+    "category": "Sports",
+    "difficulty": "easy",
+    "text": "How many rings are on the Olympic flag?",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "answer": 1,
+    "explanation": "The Olympic symbol has five interlocking rings.",
+    "time": 15
+  },
+  {
+    "id": "q049",
+    "category": "Sports",
+    "difficulty": "medium",
+    "text": "In tennis, what score is called deuce?",
+    "options": [
+      "30–30",
+      "40–40",
+      "15–15",
+      "Advantage"
+    ],
+    "answer": 1,
+    "explanation": "Deuce means both players have at least 40 points and are tied.",
+    "time": 15
+  },
+  {
+    "id": "q050",
+    "category": "Sports",
+    "difficulty": "easy",
+    "text": "Which sport uses a shuttlecock?",
+    "options": [
+      "Squash",
+      "Badminton",
+      "Table tennis",
+      "Lacrosse"
+    ],
+    "answer": 1,
+    "explanation": "A shuttlecock is used in badminton.",
+    "time": 15
+  },
+  {
+    "id": "q051",
+    "category": "Entertainment",
+    "difficulty": "easy",
+    "text": "Which fictional detective lives at 221B Baker Street?",
+    "options": [
+      "Hercule Poirot",
+      "Sherlock Holmes",
+      "Miss Marple",
+      "Sam Spade"
+    ],
+    "answer": 1,
+    "explanation": "Sherlock Holmes is associated with 221B Baker Street.",
+    "time": 15
+  },
+  {
+    "id": "q052",
+    "category": "Entertainment",
+    "difficulty": "medium",
+    "text": "Which film series features the fictional land of Wakanda?",
+    "options": [
+      "Star Wars",
+      "The Matrix",
+      "Black Panther / Marvel",
+      "Dune"
+    ],
+    "answer": 2,
+    "explanation": "Wakanda is the fictional nation in Marvel’s Black Panther stories.",
+    "time": 15
+  },
+  {
+    "id": "q053",
+    "category": "Art",
+    "difficulty": "medium",
+    "text": "Bharatanatyam is a classical dance form associated with which Indian state?",
+    "options": [
+      "Kerala",
+      "Tamil Nadu",
+      "Odisha",
+      "Assam"
+    ],
+    "answer": 1,
+    "explanation": "Bharatanatyam has deep roots in Tamil Nadu.",
+    "time": 15
+  },
+  {
+    "id": "q054",
+    "category": "Art",
+    "difficulty": "easy",
+    "text": "Which instrument typically has 88 keys?",
+    "options": [
+      "Violin",
+      "Flute",
+      "Piano",
+      "Tabla"
+    ],
+    "answer": 2,
+    "explanation": "A standard modern piano usually has 88 keys.",
+    "time": 15
+  },
+  {
+    "id": "q055",
+    "category": "Civics",
+    "difficulty": "medium",
+    "text": "How many fundamental duties are listed in the Indian Constitution?",
+    "options": [
+      "8",
+      "10",
+      "11",
+      "12"
+    ],
+    "answer": 2,
+    "explanation": "The Constitution currently lists 11 Fundamental Duties.",
+    "time": 15
+  },
+  {
+    "id": "q056",
+    "category": "Civics",
+    "difficulty": "easy",
+    "text": "What is the lower house of India’s Parliament called?",
+    "options": [
+      "Rajya Sabha",
+      "Lok Sabha",
+      "Vidhan Parishad",
+      "Gram Sabha"
+    ],
+    "answer": 1,
+    "explanation": "The Lok Sabha is the House of the People.",
+    "time": 15
+  },
+  {
+    "id": "q057",
+    "category": "Economics",
+    "difficulty": "easy",
+    "text": "What is the currency of Japan?",
+    "options": [
+      "Won",
+      "Yuan",
+      "Yen",
+      "Baht"
+    ],
+    "answer": 2,
+    "explanation": "Japan’s currency is the yen.",
+    "time": 15
+  },
+  {
+    "id": "q058",
+    "category": "Economics",
+    "difficulty": "medium",
+    "text": "Inflation generally means what?",
+    "options": [
+      "A fall in prices",
+      "A sustained rise in general prices",
+      "A rise in exports only",
+      "A fall in wages only"
+    ],
+    "answer": 1,
+    "explanation": "Inflation is a sustained increase in the general price level.",
+    "time": 15
+  },
+  {
+    "id": "q059",
+    "category": "Environment",
+    "difficulty": "easy",
+    "text": "Which of these is a renewable energy source?",
+    "options": [
+      "Coal",
+      "Natural gas",
+      "Solar",
+      "Diesel"
+    ],
+    "answer": 2,
+    "explanation": "Solar energy is replenished continuously by sunlight.",
+    "time": 15
+  },
+  {
+    "id": "q060",
+    "category": "Environment",
+    "difficulty": "medium",
+    "text": "What is the main gas responsible for the human-caused greenhouse effect?",
+    "options": [
+      "Helium",
+      "Carbon dioxide",
+      "Neon",
+      "Hydrogen"
+    ],
+    "answer": 1,
+    "explanation": "Carbon dioxide is a major long-lived greenhouse gas from human activity.",
+    "time": 15
+  },
+  {
+    "id": "q061",
+    "category": "Space",
+    "difficulty": "easy",
+    "text": "Which planet has the most prominent ring system?",
+    "options": [
+      "Mars",
+      "Saturn",
+      "Earth",
+      "Mercury"
+    ],
+    "answer": 1,
+    "explanation": "Saturn’s extensive rings are made mostly of ice and rocky particles.",
+    "time": 15
+  },
+  {
+    "id": "q062",
+    "category": "Space",
+    "difficulty": "medium",
+    "text": "What is the name of the galaxy that contains our Solar System?",
+    "options": [
+      "Andromeda",
+      "Whirlpool",
+      "Milky Way",
+      "Sombrero"
+    ],
+    "answer": 2,
+    "explanation": "Our Solar System is located in the Milky Way.",
+    "time": 15
+  },
+  {
+    "id": "q063",
+    "category": "Space",
+    "difficulty": "hard",
+    "text": "What is the boundary around a black hole beyond which light cannot escape called?",
+    "options": [
+      "Accretion disk",
+      "Event horizon",
+      "Singularity line",
+      "Photon cloud"
+    ],
+    "answer": 1,
+    "explanation": "The event horizon marks the point of no return.",
+    "time": 15
+  },
+  {
+    "id": "q064",
+    "category": "India",
+    "difficulty": "easy",
+    "text": "What is the capital of Rajasthan?",
+    "options": [
+      "Udaipur",
+      "Jaipur",
+      "Jodhpur",
+      "Kota"
+    ],
+    "answer": 1,
+    "explanation": "Jaipur is the capital of Rajasthan.",
+    "time": 15
+  },
+  {
+    "id": "q065",
+    "category": "India",
+    "difficulty": "medium",
+    "text": "Which Indian space mission made a soft landing near the Moon’s south polar region in 2023?",
+    "options": [
+      "Chandrayaan-1",
+      "Mangalyaan",
+      "Chandrayaan-3",
+      "Aditya-L1"
+    ],
+    "answer": 2,
+    "explanation": "Chandrayaan-3 achieved the landing in August 2023.",
+    "time": 15
+  },
+  {
+    "id": "q066",
+    "category": "India",
+    "difficulty": "easy",
+    "text": "Which Indian festival is widely known as the Festival of Lights?",
+    "options": [
+      "Holi",
+      "Pongal",
+      "Diwali",
+      "Onam"
+    ],
+    "answer": 2,
+    "explanation": "Diwali is popularly known as the Festival of Lights.",
+    "time": 15
+  },
+  {
+    "id": "q067",
+    "category": "Literature",
+    "difficulty": "easy",
+    "text": "Who wrote the Harry Potter series?",
+    "options": [
+      "Suzanne Collins",
+      "J. K. Rowling",
+      "J. R. R. Tolkien",
+      "Roald Dahl"
+    ],
+    "answer": 1,
+    "explanation": "J. K. Rowling authored the Harry Potter novels.",
+    "time": 15
+  },
+  {
+    "id": "q068",
+    "category": "Literature",
+    "difficulty": "medium",
+    "text": "Who wrote the Tamil classic Tirukkural?",
+    "options": [
+      "Ilango Adigal",
+      "Thiruvalluvar",
+      "Kambar",
+      "Avvaiyar"
+    ],
+    "answer": 1,
+    "explanation": "The Tirukkural is traditionally attributed to Thiruvalluvar.",
+    "time": 15
+  },
+  {
+    "id": "q069",
+    "category": "Food",
+    "difficulty": "easy",
+    "text": "Sushi is most closely associated with which country?",
+    "options": [
+      "Japan",
+      "Mexico",
+      "Greece",
+      "Brazil"
+    ],
+    "answer": 0,
+    "explanation": "Sushi is a Japanese dish featuring vinegared rice.",
+    "time": 15
+  },
+  {
+    "id": "q070",
+    "category": "Food",
+    "difficulty": "medium",
+    "text": "Which spice gives turmeric its characteristic yellow colour?",
+    "options": [
+      "Capsaicin",
+      "Curcumin",
+      "Piperine",
+      "Cinnamaldehyde"
+    ],
+    "answer": 1,
+    "explanation": "Curcumin is the principal yellow pigment in turmeric.",
+    "time": 15
+  },
+  {
+    "id": "q071",
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "text": "How many sides does a hexagon have?",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "answer": 1,
+    "explanation": "A hexagon has six sides.",
+    "time": 15
+  },
+  {
+    "id": "q072",
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "text": "Which organization publishes the World Economic Outlook?",
+    "options": [
+      "UNESCO",
+      "IMF",
+      "WHO",
+      "WTO"
+    ],
+    "answer": 1,
+    "explanation": "The International Monetary Fund publishes the World Economic Outlook.",
+    "time": 15
+  },
+  {
+    "id": "q073",
+    "category": "General Knowledge",
+    "difficulty": "hard",
+    "text": "Which scientist introduced the uncertainty principle?",
+    "options": [
+      "Niels Bohr",
+      "Werner Heisenberg",
+      "Erwin Schrödinger",
+      "Max Planck"
+    ],
+    "answer": 1,
+    "explanation": "Heisenberg formulated the uncertainty principle in quantum mechanics.",
+    "time": 15
+  },
+  {
+    "id": "q074",
+    "category": "Biology",
+    "difficulty": "medium",
+    "text": "Which organelle is often called the powerhouse of the cell?",
+    "options": [
+      "Nucleus",
+      "Mitochondrion",
+      "Lysosome",
+      "Chloroplast"
+    ],
+    "answer": 1,
+    "explanation": "Mitochondria generate much of a cell’s usable chemical energy.",
+    "time": 15
+  },
+  {
+    "id": "q075",
+    "category": "Biology",
+    "difficulty": "easy",
+    "text": "How many chambers does a human heart have?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": 2,
+    "explanation": "The human heart has two atria and two ventricles.",
+    "time": 15
+  },
+  {
+    "id": "q076",
+    "category": "Physics",
+    "difficulty": "medium",
+    "text": "What is the SI unit of force?",
+    "options": [
+      "Joule",
+      "Watt",
+      "Newton",
+      "Pascal"
+    ],
+    "answer": 2,
+    "explanation": "Force is measured in newtons.",
+    "time": 15
+  },
+  {
+    "id": "q077",
+    "category": "Physics",
+    "difficulty": "hard",
+    "text": "Which law states that every action has an equal and opposite reaction?",
+    "options": [
+      "Newton’s first law",
+      "Newton’s second law",
+      "Newton’s third law",
+      "Law of gravitation"
+    ],
+    "answer": 2,
+    "explanation": "Newton’s third law describes action–reaction force pairs.",
+    "time": 15
+  },
+  {
+    "id": "q078",
+    "category": "Languages",
+    "difficulty": "medium",
+    "text": "What is the term for a word that has the opposite meaning of another word?",
+    "options": [
+      "Synonym",
+      "Antonym",
+      "Homonym",
+      "Acronym"
+    ],
+    "answer": 1,
+    "explanation": "An antonym is a word with an opposite meaning.",
+    "time": 15
+  },
+  {
+    "id": "q079",
+    "category": "Nature",
+    "difficulty": "easy",
+    "text": "What is the largest mammal on Earth?",
+    "options": [
+      "African elephant",
+      "Blue whale",
+      "Giraffe",
+      "Orca"
+    ],
+    "answer": 1,
+    "explanation": "The blue whale is the largest known animal.",
+    "time": 15
+  },
+  {
+    "id": "q080",
+    "category": "Nature",
+    "difficulty": "medium",
+    "text": "Which part of a plant primarily absorbs water from soil?",
+    "options": [
+      "Leaves",
+      "Flowers",
+      "Roots",
+      "Stem"
+    ],
+    "answer": 2,
+    "explanation": "Roots absorb water and minerals from the soil.",
+    "time": 15
+  },
+  {
+    "id": "q081",
+    "category": "Business",
+    "difficulty": "medium",
+    "text": "What does IPO stand for in finance?",
+    "options": [
+      "Initial Public Offering",
+      "International Purchase Order",
+      "Internal Price Option",
+      "Indexed Profit Output"
+    ],
+    "answer": 0,
+    "explanation": "An IPO is when a company offers shares to the public for the first time.",
+    "time": 15
+  },
+  {
+    "id": "q082",
+    "category": "World Culture",
+    "difficulty": "medium",
+    "text": "The ancient Olympic Games originated in which country?",
+    "options": [
+      "Italy",
+      "Egypt",
+      "Greece",
+      "Turkey"
+    ],
+    "answer": 2,
+    "explanation": "The ancient games were held at Olympia in Greece.",
+    "time": 15
+  },
+  {
+    "id": "q083",
+    "category": "Science",
+    "difficulty": "easy",
+    "text": "What is the chemical symbol for gold?",
+    "options": [
+      "Ag",
+      "Au",
+      "Gd",
+      "Go"
+    ],
+    "answer": 1,
+    "explanation": "Gold uses the symbol Au, from the Latin word aurum.",
+    "time": 15
+  },
+  {
+    "id": "q084",
+    "category": "Science",
+    "difficulty": "easy",
+    "text": "Which part of a plant usually absorbs water from soil?",
+    "options": [
+      "Leaves",
+      "Flower",
+      "Roots",
+      "Stem"
+    ],
+    "answer": 2,
+    "explanation": "Root hairs increase the surface area for absorbing water and minerals.",
+    "time": 15
+  },
+  {
+    "id": "q085",
+    "category": "Science",
+    "difficulty": "medium",
+    "text": "What is the SI unit of electric current?",
+    "options": [
+      "Volt",
+      "Watt",
+      "Ampere",
+      "Ohm"
+    ],
+    "answer": 2,
+    "explanation": "Electric current is measured in amperes (A), named after André-Marie Ampère.",
+    "time": 15
+  },
+  {
+    "id": "q086",
+    "category": "Science",
+    "difficulty": "medium",
+    "text": "Which blood cells help the body fight infections?",
+    "options": [
+      "Red blood cells",
+      "White blood cells",
+      "Platelets",
+      "Plasma"
+    ],
+    "answer": 1,
+    "explanation": "White blood cells are part of the immune system and help defend against pathogens.",
+    "time": 15
+  },
+  {
+    "id": "q087",
+    "category": "Space",
+    "difficulty": "easy",
+    "text": "Which planet has the most prominent ring system?",
+    "options": [
+      "Mars",
+      "Saturn",
+      "Earth",
+      "Mercury"
+    ],
+    "answer": 1,
+    "explanation": "Saturn’s bright rings are made mostly of countless pieces of ice and rock.",
+    "time": 15
+  },
+  {
+    "id": "q088",
+    "category": "Space",
+    "difficulty": "medium",
+    "text": "What is the name of the galaxy that contains our Solar System?",
+    "options": [
+      "Andromeda",
+      "Whirlpool",
+      "Milky Way",
+      "Sombrero"
+    ],
+    "answer": 2,
+    "explanation": "Our Solar System is located in the Milky Way, a barred spiral galaxy.",
+    "time": 15
+  },
+  {
+    "id": "q089",
+    "category": "Geography",
+    "difficulty": "easy",
+    "text": "Which continent contains the Sahara Desert?",
+    "options": [
+      "Asia",
+      "Africa",
+      "Australia",
+      "South America"
+    ],
+    "answer": 1,
+    "explanation": "The Sahara stretches across much of North Africa.",
+    "time": 15
+  },
+  {
+    "id": "q090",
+    "category": "Geography",
+    "difficulty": "medium",
+    "text": "What is the capital city of Canada?",
+    "options": [
+      "Toronto",
+      "Vancouver",
+      "Ottawa",
+      "Montreal"
+    ],
+    "answer": 2,
+    "explanation": "Ottawa, in Ontario, is Canada’s national capital.",
+    "time": 15
+  },
+  {
+    "id": "q091",
+    "category": "History",
+    "difficulty": "easy",
+    "text": "The ancient city of Rome was built beside which river?",
+    "options": [
+      "Nile",
+      "Tiber",
+      "Danube",
+      "Seine"
+    ],
+    "answer": 1,
+    "explanation": "Rome developed along the Tiber River in central Italy.",
+    "time": 15
+  },
+  {
+    "id": "q092",
+    "category": "History",
+    "difficulty": "medium",
+    "text": "The printing press associated with Johannes Gutenberg spread in which century?",
+    "options": [
+      "12th",
+      "14th",
+      "15th",
+      "17th"
+    ],
+    "answer": 2,
+    "explanation": "Gutenberg’s movable-type printing press spread in Europe during the 15th century.",
+    "time": 15
+  },
+  {
+    "id": "q093",
+    "category": "Technology",
+    "difficulty": "easy",
+    "text": "What does CPU stand for?",
+    "options": [
+      "Central Processing Unit",
+      "Computer Power Utility",
+      "Core Program Upload",
+      "Central Print Unit"
+    ],
+    "answer": 0,
+    "explanation": "The CPU executes instructions and coordinates many operations inside a computer.",
+    "time": 15
+  },
+  {
+    "id": "q094",
+    "category": "Technology",
+    "difficulty": "medium",
+    "text": "Which data structure follows the First In, First Out principle?",
+    "options": [
+      "Stack",
+      "Queue",
+      "Tree",
+      "Graph"
+    ],
+    "answer": 1,
+    "explanation": "A queue removes items in the same order they were added: FIFO.",
+    "time": 15
+  },
+  {
+    "id": "q095",
+    "category": "Technology",
+    "difficulty": "medium",
+    "text": "What does HTTPS add to HTTP?",
+    "options": [
+      "Image compression",
+      "Encrypted transport using TLS",
+      "Faster DNS",
+      "Offline storage"
+    ],
+    "answer": 1,
+    "explanation": "HTTPS protects data in transit using TLS encryption and server authentication.",
+    "time": 15
+  },
+  {
+    "id": "q096",
+    "category": "Math & Logic",
+    "difficulty": "easy",
+    "text": "What is 12 × 8?",
+    "options": [
+      "84",
+      "92",
+      "96",
+      "108"
+    ],
+    "answer": 2,
+    "explanation": "12 multiplied by 8 equals 96.",
+    "time": 15
+  },
+  {
+    "id": "q097",
+    "category": "Math & Logic",
+    "difficulty": "medium",
+    "text": "A triangle has angles of 50° and 60°. What is the third angle?",
+    "options": [
+      "60°",
+      "70°",
+      "80°",
+      "90°"
+    ],
+    "answer": 1,
+    "explanation": "The interior angles of a triangle add up to 180°, so 180 − 50 − 60 = 70°.",
+    "time": 15
+  },
+  {
+    "id": "q098",
+    "category": "Math & Logic",
+    "difficulty": "medium",
+    "text": "What is the next number in the sequence 2, 4, 8, 16, ...?",
+    "options": [
+      "18",
+      "24",
+      "30",
+      "32"
+    ],
+    "answer": 3,
+    "explanation": "Each term is doubled, so 16 × 2 = 32.",
+    "time": 15
+  },
+  {
+    "id": "q099",
+    "category": "Sports",
+    "difficulty": "easy",
+    "text": "How many players from one team are on the field in a standard football (soccer) match?",
+    "options": [
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "answer": 2,
+    "explanation": "A standard football team fields 11 players, including the goalkeeper.",
+    "time": 15
+  },
+  {
+    "id": "q100",
+    "category": "Arts & Literature",
+    "difficulty": "easy",
+    "text": "Who wrote the play Romeo and Juliet?",
+    "options": [
+      "Charles Dickens",
+      "William Shakespeare",
+      "Jane Austen",
+      "George Orwell"
+    ],
+    "answer": 1,
+    "explanation": "William Shakespeare wrote the tragedy Romeo and Juliet.",
+    "time": 15
+  },
+  {
+    "id": "q101",
+    "category": "Arts & Literature",
+    "difficulty": "medium",
+    "text": "Which instrument typically has 88 keys?",
+    "options": [
+      "Violin",
+      "Flute",
+      "Piano",
+      "Trumpet"
+    ],
+    "answer": 2,
+    "explanation": "A standard modern piano has 88 keys: 52 white and 36 black.",
+    "time": 15
+  },
+  {
+    "id": "q102",
+    "category": "India & Civics",
+    "difficulty": "easy",
+    "text": "What is the national animal of India?",
+    "options": [
+      "Lion",
+      "Bengal tiger",
+      "Elephant",
+      "Peacock"
+    ],
+    "answer": 1,
+    "explanation": "The Bengal tiger is India’s national animal.",
+    "time": 15
+  },
+  {
+    "id": "q103",
+    "category": "India & Civics",
+    "difficulty": "medium",
+    "text": "Which part of the Indian Constitution contains the Fundamental Rights?",
+    "options": [
+      "Part I",
+      "Part II",
+      "Part III",
+      "Part IV"
+    ],
+    "answer": 2,
+    "explanation": "Fundamental Rights are set out in Part III of the Constitution of India.",
+    "time": 15
+  },
+  {
+    "id": "q104",
+    "category": "Environment & Nature",
+    "difficulty": "easy",
+    "text": "Which gas do plants absorb during photosynthesis?",
+    "options": [
+      "Oxygen",
+      "Carbon dioxide",
+      "Nitrogen",
+      "Hydrogen"
+    ],
+    "answer": 1,
+    "explanation": "Plants use carbon dioxide and water, with light energy, to make sugars.",
+    "time": 15
+  },
+  {
+    "id": "q105",
+    "category": "Environment & Nature",
+    "difficulty": "medium",
+    "text": "What is the term for the variety of life in an ecosystem?",
+    "options": [
+      "Biodiversity",
+      "Geology",
+      "Weathering",
+      "Salinity"
+    ],
+    "answer": 0,
+    "explanation": "Biodiversity describes the variety of living organisms in an area or on Earth.",
+    "time": 15
+  },
+  {
+    "id": "q106",
+    "category": "Economics & Business",
+    "difficulty": "easy",
+    "text": "What does a consumer generally do in an economy?",
+    "options": [
+      "Produces all goods",
+      "Purchases goods and services",
+      "Sets every tax rate",
+      "Prints currency"
+    ],
+    "answer": 1,
+    "explanation": "Consumers buy and use goods and services to satisfy needs and wants.",
+    "time": 15
+  },
+  {
+    "id": "q107",
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "text": "How many sides does a hexagon have?",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "answer": 1,
+    "explanation": "A hexagon is a polygon with six sides.",
+    "time": 15
+  },
+  {
+    "id": "q108",
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "text": "Which language is primarily used to style web pages?",
+    "options": [
+      "HTML",
+      "CSS",
+      "SQL",
+      "Bash"
+    ],
+    "answer": 1,
+    "explanation": "CSS controls the visual presentation and layout of HTML documents.",
+    "time": 15
+  },
+  {
+    "id": "q109",
+    "category": "Biology",
+    "difficulty": "medium",
+    "text": "Which molecule carries genetic instructions in most living organisms?",
+    "options": [
+      "ATP",
+      "DNA",
+      "Glucose",
+      "Chlorophyll"
+    ],
+    "answer": 1,
+    "explanation": "DNA stores hereditary information used in growth, development and reproduction.",
+    "time": 15
+  },
+  {
+    "id": "q110",
+    "category": "Physics",
+    "difficulty": "medium",
+    "text": "What is the approximate speed of light in a vacuum?",
+    "options": [
+      "300,000 km/s",
+      "30,000 km/s",
+      "3,000 km/s",
+      "300 km/s"
+    ],
+    "answer": 0,
+    "explanation": "Light travels at approximately 299,792 kilometres per second in a vacuum.",
+    "time": 15
+  },
+  {
+    "id": "q111",
+    "category": "Languages",
+    "difficulty": "easy",
+    "text": "Which punctuation mark usually ends a direct question?",
+    "options": [
+      "Comma",
+      "Full stop",
+      "Question mark",
+      "Colon"
+    ],
+    "answer": 2,
+    "explanation": "A question mark is used at the end of a direct question.",
+    "time": 15
+  },
+  {
+    "id": "q112",
+    "category": "World Culture",
+    "difficulty": "medium",
+    "text": "Origami is the traditional art of folding what?",
+    "options": [
+      "Fabric",
+      "Paper",
+      "Wood",
+      "Metal"
+    ],
+    "answer": 1,
+    "explanation": "Origami is a Japanese paper-folding art that creates shapes and figures.",
+    "time": 15
+  }
+]
